@@ -5,6 +5,10 @@
 <!-- browserapis:start -->
 ### chrome-stable
   
+#### 158.0.8127.107 (`2026-12-1`) 
+No browser API changes.
+
+  
 #### 158.0.8127.88 (`2026-11-23`) 
 No browser API changes.
 
@@ -1179,10 +1183,6 @@ No browser API changes.
 
   
 #### 150.0.7871.128 (`2026-7-16`) 
-No browser API changes.
-
-  
-#### 150.0.7871.124 (`2026-7-14`) 
 No browser API changes.
 
   
