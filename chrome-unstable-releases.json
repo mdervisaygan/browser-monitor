@@ -1,6 +1,50 @@
 [
   {
     "channel": "Dev",
+    "chromium_main_branch_position": 1760933,
+    "hashes": {
+      "angle": "67024f7466b2ff4681d665076d2508df0dd7ece2",
+      "chromium": "733e89afbbda2d790bec96938771a08b509a9a95",
+      "dawn": "c92b218628cd74bdabf9783e885f7ced41e92c5a",
+      "devtools": "bea0577be0800ecbe254a6fd3d1a7a97b366ca54",
+      "pdfium": "5a24338b9bbe8c466b1f705a9dd5a67432b3a447",
+      "skia": "4e9f3c7c71f0dfb4a700a54f538d4e8d75724f87",
+      "v8": "5dc979d1da5fe84a258f741f16d64ff46cc918db",
+      "webrtc": "708ca7197f32f9910efb005f14bbfe8be2a25353"
+    },
+    "milestone": 161,
+    "platform": "Linux",
+    "previous_version": "160.0.8171.0",
+    "time": 1796407179324,
+    "version": "161.0.8198.0",
+    "previousVersion": "160.0.8171.0",
+    "versionMajor": 161,
+    "date": "2026-12-4",
+    "browserApis": {
+      "count": 9518,
+      "added": 0,
+      "removed": 1
+    },
+    "cdp": {
+      "protocolHash": "1f4af8f1",
+      "commandsCount": 680,
+      "commandsHash": "fb1fe11d",
+      "eventsCount": 232,
+      "eventsHash": "5eff3c20"
+    },
+    "previousHashes": {
+      "angle": "95d77966a9a074aea1c5e36c78a96640f0b88713",
+      "chromium": "96c4a2734b92dc38701c139d3e5a720c44528e91",
+      "dawn": "7aadf23ba29dee6580ff64281549ff5888768aea",
+      "devtools": "44d8ec52566bbced01ca132d0c94c0b06e0d40ed",
+      "pdfium": "68f43efa71ac66ba843ba286bb76d075aa1c49df",
+      "skia": "594e2b2e2d0c0e912749407d312eb1fba3efc099",
+      "v8": "a51170941fa4c6c3ac5ec5858e214a7781e3837a",
+      "webrtc": "39cb8649117733662b719c735c88e098de3f1191"
+    }
+  },
+  {
+    "channel": "Dev",
     "chromium_main_branch_position": 1748523,
     "hashes": {
       "angle": "95d77966a9a074aea1c5e36c78a96640f0b88713",
@@ -1259,50 +1303,6 @@
     },
     "cdp": {
       "protocolHash": "3369a5b1",
-      "commandsCount": 667,
-      "commandsHash": "560add7c",
-      "eventsCount": 237,
-      "eventsHash": "06c4fec7"
-    },
-    "previousHashes": {
-      "angle": "2fa71e3cedf6703ae20b72ed6f2181d2811026c7",
-      "chromium": "fa84e89a708a70358b5e9b0dbf193c363b9d6f66",
-      "dawn": "35e124b3aad87032541747a0a4bc1bb87bc338c4",
-      "devtools": "b26ad404a2563da59fd0a87f5d6473c8451db534",
-      "pdfium": "e1decb6e4d295a8adf707bd376164fd437e91417",
-      "skia": "4e4bde8edac912fbd6f40135748bcbe0e59fd511",
-      "v8": "e1d82a0f4f93c0db4db35c2a0d51ce30d5198acf",
-      "webrtc": "22f071a33eb46cbabcbf05961127dde7a2e3d908"
-    }
-  },
-  {
-    "channel": "Dev",
-    "chromium_main_branch_position": 1622129,
-    "hashes": {
-      "angle": "2fa71e3cedf6703ae20b72ed6f2181d2811026c7",
-      "chromium": "fa84e89a708a70358b5e9b0dbf193c363b9d6f66",
-      "dawn": "35e124b3aad87032541747a0a4bc1bb87bc338c4",
-      "devtools": "b26ad404a2563da59fd0a87f5d6473c8451db534",
-      "pdfium": "e1decb6e4d295a8adf707bd376164fd437e91417",
-      "skia": "4e4bde8edac912fbd6f40135748bcbe0e59fd511",
-      "v8": "e1d82a0f4f93c0db4db35c2a0d51ce30d5198acf",
-      "webrtc": "22f071a33eb46cbabcbf05961127dde7a2e3d908"
-    },
-    "milestone": 149,
-    "platform": "Linux",
-    "previous_version": "149.0.7808.0",
-    "time": 1777560490703,
-    "version": "149.0.7815.2",
-    "previousVersion": "149.0.7808.0",
-    "versionMajor": 149,
-    "date": "2026-4-30",
-    "browserApis": {
-      "count": 9343,
-      "added": 0,
-      "removed": 0
-    },
-    "cdp": {
-      "protocolHash": "7878d586",
       "commandsCount": 667,
       "commandsHash": "560add7c",
       "eventsCount": 237,

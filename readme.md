@@ -1188,6 +1188,30 @@ No browser API changes.
   
 ### chrome-unstable
   
+#### 161.0.8198.0 (`2026-12-4`) ⚡
+Added 0 APIs, removed 1 (see: [diff](./browser_apis/chrome-unstable_160.0.8171.0_to_161.0.8198.0.diff), [json](./browser_apis/chrome-unstable_160.0.8171.0_to_161.0.8198.0.json), [full list](./browser_apis/chrome-unstable_161.0.8198.0.json))
+ ```diff
+--- ./browser_apis/chrome-unstable_160.0.8171.0.json	2026-12-05 00:17:52.089771392 +0000
++++ ./browser_apis/chrome-unstable_161.0.8198.0.json	2026-12-05 00:18:24.981824248 +0000
+@@ -1,6 +1,6 @@
+ {
+   "browser": "chrome-unstable",
+-  "browserApiCount": 9519,
++  "browserApiCount": 9518,
+   "browserApis": [
+     "AbsoluteOrientationSensor",
+     "AbsoluteOrientationSensor.prototype",
+@@ -9458,7 +9458,6 @@
+     "webkitRTCPeerConnection.prototype.close",
+     "webkitRTCPeerConnection.prototype.connectionState",
+     "webkitRTCPeerConnection.prototype.createAnswer",
+-    "webkitRTCPeerConnection.prototype.createDTMFSender",
+     "webkitRTCPeerConnection.prototype.createDataChannel",
+     "webkitRTCPeerConnection.prototype.createOffer",
+     "webkitRTCPeerConnection.prototype.currentLocalDescription",
+```
+
+  
 #### 160.0.8171.0 (`2026-11-20`) ⚡
 Added 0 APIs, removed 15 (see: [diff](./browser_apis/chrome-unstable_160.0.8157.0_to_160.0.8171.0.diff), [json](./browser_apis/chrome-unstable_160.0.8157.0_to_160.0.8171.0.json), [full list](./browser_apis/chrome-unstable_160.0.8171.0.json))
  ```diff
@@ -3231,10 +3255,6 @@ Added 7 APIs, removed 0 (see: [diff](./browser_apis/chrome-unstable_150.0.7828.2
 
   
 #### 150.0.7828.2 (`2026-5-7`) 
-No browser API changes.
-
-  
-#### 149.0.7815.2 (`2026-4-30`) 
 No browser API changes.
 
   <!-- browserapis:end -->
