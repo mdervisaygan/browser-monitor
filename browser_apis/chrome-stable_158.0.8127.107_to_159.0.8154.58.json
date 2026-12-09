@@ -1,0 +1,45 @@
+{
+  "browser": "chrome-stable",
+  "version": {
+    "from": "158.0.8127.107",
+    "to": "159.0.8154.58"
+  },
+  "browserApis": {
+    "added": [
+      "Sanitizer.prototype.setJavascriptURLs",
+      "WebTransport.prototype.congestionControl",
+      "WebTransport.prototype.createSendGroup",
+      "WebTransport.prototype.exportKeyingMaterial",
+      "WebTransportDatagramDuplexStream.prototype.createWritable",
+      "WebTransportDatagramsWritable",
+      "WebTransportDatagramsWritable.prototype",
+      "WebTransportDatagramsWritable.prototype.sendGroup",
+      "WebTransportDatagramsWritable.prototype.sendOrder",
+      "WebTransportReceiveStream",
+      "WebTransportReceiveStream.prototype",
+      "WebTransportReceiveStream.prototype.getStats",
+      "WebTransportSendGroup",
+      "WebTransportSendGroup.prototype",
+      "WebTransportSendGroup.prototype.getStats",
+      "WebTransportSendStream",
+      "WebTransportSendStream.prototype",
+      "WebTransportSendStream.prototype.getStats",
+      "WebTransportSendStream.prototype.sendGroup",
+      "WebTransportSendStream.prototype.sendOrder"
+    ],
+    "removed": [
+      "HTMLAnchorElement.prototype.attributionSrc",
+      "HTMLAreaElement.prototype.attributionSrc",
+      "HTMLIFrameElement.prototype.adAuctionHeaders",
+      "HTMLIFrameElement.prototype.browsingTopics",
+      "HTMLScriptElement.prototype.attributionSrc",
+      "Image.prototype.attributionSrc",
+      "Image.prototype.browsingTopics",
+      "ProtectedAudience",
+      "ProtectedAudience.prototype",
+      "ProtectedAudience.prototype.queryFeatureSupport",
+      "XMLDocument.prototype.browsingTopics",
+      "XMLHttpRequest.prototype.setAttributionReporting"
+    ]
+  }
+}
