@@ -1,0 +1,18 @@
+--- ./browser_apis/chrome-unstable_161.0.8198.0.json	2026-12-12 03:48:08.735805389 +0000
++++ ./browser_apis/chrome-unstable_161.0.8212.0.json	2026-12-12 03:48:39.610811642 +0000
+@@ -1,6 +1,6 @@
+ {
+   "browser": "chrome-unstable",
+-  "browserApiCount": 9518,
++  "browserApiCount": 9519,
+   "browserApis": [
+     "AbsoluteOrientationSensor",
+     "AbsoluteOrientationSensor.prototype",
+@@ -3992,6 +3992,7 @@
+     "Navigator.prototype.getGamepads",
+     "Navigator.prototype.getInstalledRelatedApps",
+     "Navigator.prototype.getUserMedia",
++    "Navigator.prototype.globalPrivacyControl",
+     "Navigator.prototype.gpu",
+     "Navigator.prototype.hardwareConcurrency",
+     "Navigator.prototype.hid",

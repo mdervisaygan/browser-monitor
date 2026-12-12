@@ -1329,6 +1329,30 @@ No browser API changes.
   
 ### chrome-unstable
   
+#### 161.0.8212.0 (`2026-12-11`) ⚡
+Added 1 APIs, removed 0 (see: [diff](./browser_apis/chrome-unstable_161.0.8198.0_to_161.0.8212.0.diff), [json](./browser_apis/chrome-unstable_161.0.8198.0_to_161.0.8212.0.json), [full list](./browser_apis/chrome-unstable_161.0.8212.0.json))
+ ```diff
+--- ./browser_apis/chrome-unstable_161.0.8198.0.json	2026-12-12 03:48:08.735805389 +0000
++++ ./browser_apis/chrome-unstable_161.0.8212.0.json	2026-12-12 03:48:39.610811642 +0000
+@@ -1,6 +1,6 @@
+ {
+   "browser": "chrome-unstable",
+-  "browserApiCount": 9518,
++  "browserApiCount": 9519,
+   "browserApis": [
+     "AbsoluteOrientationSensor",
+     "AbsoluteOrientationSensor.prototype",
+@@ -3992,6 +3992,7 @@
+     "Navigator.prototype.getGamepads",
+     "Navigator.prototype.getInstalledRelatedApps",
+     "Navigator.prototype.getUserMedia",
++    "Navigator.prototype.globalPrivacyControl",
+     "Navigator.prototype.gpu",
+     "Navigator.prototype.hardwareConcurrency",
+     "Navigator.prototype.hid",
+```
+
+  
 #### 161.0.8198.0 (`2026-12-4`) ⚡
 Added 0 APIs, removed 1 (see: [diff](./browser_apis/chrome-unstable_160.0.8171.0_to_161.0.8198.0.diff), [json](./browser_apis/chrome-unstable_160.0.8171.0_to_161.0.8198.0.json), [full list](./browser_apis/chrome-unstable_161.0.8198.0.json))
  ```diff
@@ -3393,9 +3417,5 @@ Added 7 APIs, removed 0 (see: [diff](./browser_apis/chrome-unstable_150.0.7828.2
      "SVGViewElement.prototype.onabort",
      "SVGViewElement.prototype.onanimationcancel",
 ```
-
-  
-#### 150.0.7828.2 (`2026-5-7`) 
-No browser API changes.
 
   <!-- browserapis:end -->

@@ -1,0 +1,13 @@
+{
+  "browser": "chrome-unstable",
+  "version": {
+    "from": "161.0.8198.0",
+    "to": "161.0.8212.0"
+  },
+  "browserApis": {
+    "added": [
+      "Navigator.prototype.globalPrivacyControl"
+    ],
+    "removed": []
+  }
+}
