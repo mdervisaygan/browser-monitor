@@ -5,6 +5,10 @@
 <!-- browserapis:start -->
 ### chrome-stable
   
+#### 159.0.8154.107 (`2026-12-15`) 
+No browser API changes.
+
+  
 #### 159.0.8154.58 (`2026-12-8`) ⚡
 Added 20 APIs, removed 12 (see: [diff](./browser_apis/chrome-stable_158.0.8127.107_to_159.0.8154.58.diff), [json](./browser_apis/chrome-stable_158.0.8127.107_to_159.0.8154.58.json), [full list](./browser_apis/chrome-stable_159.0.8154.58.json))
  ```diff
@@ -1320,10 +1324,6 @@ Added 52 APIs, removed 0 (see: [diff](./browser_apis/chrome-stable_150.0.7871.18
 
   
 #### 150.0.7871.186 (`2026-7-23`) 
-No browser API changes.
-
-  
-#### 150.0.7871.181 (`2026-7-21`) 
 No browser API changes.
 
   
