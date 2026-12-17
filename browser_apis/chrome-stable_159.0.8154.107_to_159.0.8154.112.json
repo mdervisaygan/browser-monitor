@@ -1,0 +1,11 @@
+{
+  "browser": "chrome-stable",
+  "version": {
+    "from": "159.0.8154.107",
+    "to": "159.0.8154.112"
+  },
+  "browserApis": {
+    "added": [],
+    "removed": []
+  }
+}

@@ -5,6 +5,10 @@
 <!-- browserapis:start -->
 ### chrome-stable
   
+#### 159.0.8154.112 (`2026-12-17`) 
+No browser API changes.
+
+  
 #### 159.0.8154.107 (`2026-12-15`) 
 No browser API changes.
 
@@ -1321,10 +1325,6 @@ Added 52 APIs, removed 0 (see: [diff](./browser_apis/chrome-stable_150.0.7871.18
      "WheelEvent.prototype.movementY",
      "WheelEvent.prototype.offsetX",
 ```
-
-  
-#### 150.0.7871.186 (`2026-7-23`) 
-No browser API changes.
 
   
 ### chrome-unstable
