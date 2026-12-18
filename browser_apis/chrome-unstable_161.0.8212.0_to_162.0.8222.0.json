@@ -1,0 +1,25 @@
+{
+  "browser": "chrome-unstable",
+  "version": {
+    "from": "161.0.8212.0",
+    "to": "162.0.8222.0"
+  },
+  "browserApis": {
+    "added": [
+      "CSSPseudoElement.prototype.selectorText",
+      "Option.prototype.constructor.prototype.convertPointFromNode",
+      "Option.prototype.constructor.prototype.convertQuadFromNode",
+      "Option.prototype.constructor.prototype.convertRectFromNode",
+      "Option.prototype.constructor.prototype.getBoxQuads",
+      "Text.prototype.convertPointFromNode",
+      "Text.prototype.convertQuadFromNode",
+      "Text.prototype.convertRectFromNode",
+      "Text.prototype.getBoxQuads",
+      "XMLDocument.prototype.convertPointFromNode",
+      "XMLDocument.prototype.convertQuadFromNode",
+      "XMLDocument.prototype.convertRectFromNode",
+      "XMLDocument.prototype.getBoxQuads"
+    ],
+    "removed": []
+  }
+}

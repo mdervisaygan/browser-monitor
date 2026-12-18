@@ -1329,6 +1329,79 @@ Added 52 APIs, removed 0 (see: [diff](./browser_apis/chrome-stable_150.0.7871.18
   
 ### chrome-unstable
   
+#### 162.0.8222.0 (`2026-12-18`) ⚡
+Added 13 APIs, removed 0 (see: [diff](./browser_apis/chrome-unstable_161.0.8212.0_to_162.0.8222.0.diff), [json](./browser_apis/chrome-unstable_161.0.8212.0_to_162.0.8222.0.json), [full list](./browser_apis/chrome-unstable_162.0.8222.0.json))
+ ```diff
+--- ./browser_apis/chrome-unstable_161.0.8212.0.json	2026-12-18 20:51:46.279709207 +0000
++++ ./browser_apis/chrome-unstable_162.0.8222.0.json	2026-12-18 20:52:19.117650981 +0000
+@@ -1,6 +1,6 @@
+ {
+   "browser": "chrome-unstable",
+-  "browserApiCount": 9519,
++  "browserApiCount": 9532,
+   "browserApis": [
+     "AbsoluteOrientationSensor",
+     "AbsoluteOrientationSensor.prototype",
+@@ -731,6 +731,7 @@
+     "CSSPseudoElement.prototype.element",
+     "CSSPseudoElement.prototype.parent",
+     "CSSPseudoElement.prototype.pseudo",
++    "CSSPseudoElement.prototype.selectorText",
+     "CSSPseudoElement.prototype.type",
+     "CSSRotate",
+     "CSSRotate.prototype",
+@@ -4453,6 +4454,9 @@
+     "Option.prototype.constructor.prototype.constructor.prototype.textContent",
+     "Option.prototype.constructor.prototype.constructor.prototype.when",
+     "Option.prototype.constructor.prototype.contentEditable",
++    "Option.prototype.constructor.prototype.convertPointFromNode",
++    "Option.prototype.constructor.prototype.convertQuadFromNode",
++    "Option.prototype.constructor.prototype.convertRectFromNode",
+     "Option.prototype.constructor.prototype.currentCSSZoom",
+     "Option.prototype.constructor.prototype.customElementRegistry",
+     "Option.prototype.constructor.prototype.dataset",
+@@ -4472,6 +4476,7 @@
+     "Option.prototype.constructor.prototype.getAttributeNode",
+     "Option.prototype.constructor.prototype.getAttributeNodeNS",
+     "Option.prototype.constructor.prototype.getBoundingClientRect",
++    "Option.prototype.constructor.prototype.getBoxQuads",
+     "Option.prototype.constructor.prototype.getClientRects",
+     "Option.prototype.constructor.prototype.getElementsByClassName",
+     "Option.prototype.constructor.prototype.getElementsByTagName",
+@@ -7219,8 +7224,12 @@
+     "Text.prototype.beforeHTML",
+     "Text.prototype.beforeHTMLUnsafe",
+     "Text.prototype.constructor",
++    "Text.prototype.convertPointFromNode",
++    "Text.prototype.convertQuadFromNode",
++    "Text.prototype.convertRectFromNode",
+     "Text.prototype.data",
+     "Text.prototype.deleteData",
++    "Text.prototype.getBoxQuads",
+     "Text.prototype.insertData",
+     "Text.prototype.length",
+     "Text.prototype.nextElementSibling",
+@@ -8561,6 +8570,9 @@
+     "XMLDocument.prototype.constructor.parseHTML",
+     "XMLDocument.prototype.constructor.parseHTMLUnsafe",
+     "XMLDocument.prototype.contentType",
++    "XMLDocument.prototype.convertPointFromNode",
++    "XMLDocument.prototype.convertQuadFromNode",
++    "XMLDocument.prototype.convertRectFromNode",
+     "XMLDocument.prototype.cookie",
+     "XMLDocument.prototype.createAttribute",
+     "XMLDocument.prototype.createAttributeNS",
+@@ -8604,6 +8616,7 @@
+     "XMLDocument.prototype.fullscreenElement",
+     "XMLDocument.prototype.fullscreenEnabled",
+     "XMLDocument.prototype.getAnimations",
++    "XMLDocument.prototype.getBoxQuads",
+     "XMLDocument.prototype.getElementById",
+     "XMLDocument.prototype.getElementsByClassName",
+     "XMLDocument.prototype.getElementsByName",
+```
+
+  
 #### 161.0.8212.0 (`2026-12-11`) ⚡
 Added 1 APIs, removed 0 (see: [diff](./browser_apis/chrome-unstable_161.0.8198.0_to_161.0.8212.0.diff), [json](./browser_apis/chrome-unstable_161.0.8198.0_to_161.0.8212.0.json), [full list](./browser_apis/chrome-unstable_161.0.8212.0.json))
  ```diff
@@ -3366,56 +3439,5 @@ Added 12 APIs, removed 0 (see: [diff](./browser_apis/chrome-unstable_150.0.7846.
   
 #### 150.0.7846.4 (`2026-5-21`) 
 No browser API changes.
-
-  
-#### 150.0.7838.0 (`2026-5-14`) ⚡
-Added 7 APIs, removed 0 (see: [diff](./browser_apis/chrome-unstable_150.0.7828.2_to_150.0.7838.0.diff), [json](./browser_apis/chrome-unstable_150.0.7828.2_to_150.0.7838.0.json), [full list](./browser_apis/chrome-unstable_150.0.7838.0.json))
- ```diff
---- ./browser_apis/chrome-unstable_150.0.7828.2.json	2026-05-14 16:34:49.519330834 +0000
-+++ ./browser_apis/chrome-unstable_150.0.7838.0.json	2026-05-14 16:35:19.617980926 +0000
-@@ -1,6 +1,6 @@
- {
-   "browser": "chrome-unstable",
--  "browserApiCount": 9343,
-+  "browserApiCount": 9350,
-   "browserApis": [
-     "AbsoluteOrientationSensor",
-     "AbsoluteOrientationSensor.prototype",
-@@ -509,6 +509,7 @@
-     "CSSAnimation.prototype.animationName",
-     "CSSContainerRule",
-     "CSSContainerRule.prototype",
-+    "CSSContainerRule.prototype.conditions",
-     "CSSContainerRule.prototype.containerName",
-     "CSSContainerRule.prototype.containerQuery",
-     "CSSCounterStyleRule",
-@@ -3472,6 +3473,8 @@
-     "MathMLElement.prototype.blur",
-     "MathMLElement.prototype.dataset",
-     "MathMLElement.prototype.focus",
-+    "MathMLElement.prototype.focusGroup",
-+    "MathMLElement.prototype.focusGroupStart",
-     "MathMLElement.prototype.nonce",
-     "MathMLElement.prototype.onabort",
-     "MathMLElement.prototype.onanimationcancel",
-@@ -4373,6 +4376,8 @@
-     "Option.prototype.constructor.prototype.enterKeyHint",
-     "Option.prototype.constructor.prototype.firstElementChild",
-     "Option.prototype.constructor.prototype.focus",
-+    "Option.prototype.constructor.prototype.focusGroup",
-+    "Option.prototype.constructor.prototype.focusGroupStart",
-     "Option.prototype.constructor.prototype.getAnimations",
-     "Option.prototype.constructor.prototype.getAttribute",
-     "Option.prototype.constructor.prototype.getAttributeNS",
-@@ -6145,6 +6150,8 @@
-     "SVGViewElement.prototype.constructor",
-     "SVGViewElement.prototype.dataset",
-     "SVGViewElement.prototype.focus",
-+    "SVGViewElement.prototype.focusGroup",
-+    "SVGViewElement.prototype.focusGroupStart",
-     "SVGViewElement.prototype.nonce",
-     "SVGViewElement.prototype.onabort",
-     "SVGViewElement.prototype.onanimationcancel",
-```
 
   <!-- browserapis:end -->
